@@ -1,5 +1,5 @@
 ## Pull Requests
-VCS -> Git -> Pull
+VCS -> Git -> Pull \
 für einen anderen Branch rechts im Menü auf den Ladeknopf drücken, danach den gewünschten Branch auswählen
 
 ## Push Requests
