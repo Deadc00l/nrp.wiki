@@ -1,3 +1,2 @@
-- Restriktionen:
-* CompleteWeekends
-* Patterns
+## Restriktionen:
+* UnwantedPatterns
