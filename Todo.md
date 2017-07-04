@@ -1,2 +1,0 @@
-## Restriktionen:
-* UnwantedPatterns
